@@ -1,6 +1,4 @@
-# Mpccongo
-
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 7.2.3.
+The project Mpccongo was generated with [Angular CLI](https://github.com/angular/angular-cli) version 7.2.3.
 
 ## Development server
 
